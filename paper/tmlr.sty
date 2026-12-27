@@ -1,0 +1,81 @@
+% TMLR-compatible style file for double-blind submission
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{tmlr}[2026/01/01 TMLR Submission Style]
+
+\RequirePackage{fancyhdr}
+\RequirePackage[round,authoryear]{natbib}
+\RequirePackage{eso-pic}
+\RequirePackage{geometry}
+
+\newif\if@accepted\@acceptedfalse
+\DeclareOption{accepted}{\@acceptedtrue}
+\newif\if@preprint\@preprintfalse
+\DeclareOption{preprint}{\@preprinttrue}
+\ProcessOptions\relax
+
+\geometry{
+  letterpaper,
+  textwidth=6.5in,
+  textheight=9.25in,
+  top=0.88in,
+  left=1.0in,
+  headheight=14pt,
+  headsep=20pt,
+  footskip=30pt
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+\if@accepted
+  \fancyhead[L]{\small Published in Transactions on Machine Learning Research}
+\else\if@preprint
+  \fancyhead[L]{\small Preprint}
+\else
+  \fancyhead[L]{\small Under review as a submission to TMLR}
+\fi\fi
+\fancyfoot[C]{\thepage}
+
+\def\maketitle{\par
+\begingroup
+  \def\thefootnote{\fnsymbol{footnote}}
+  \def\@makefnmark{\hbox to 0pt{$^{\@thefnmark}$\hss}}
+  \@maketitle \@thanks
+\endgroup
+\setcounter{footnote}{0}
+\let\maketitle\relax \let\@maketitle\relax
+\gdef\@thanks{}\gdef\@author{}\gdef\@title{}\let\thanks\relax}
+
+\def\@maketitle{%
+  \vbox{\hsize\textwidth
+  \linewidth\hsize
+  \vskip 0.1in
+  \hrule height 1.2pt
+  \vskip 0.18in
+  {\LARGE\bf\raggedright \@title\par}
+  \vskip 0.14in
+  \hrule height 0.6pt
+  \vskip 0.16in
+  \if@accepted
+    {\normalsize\bf \@author\par}
+  \else\if@preprint
+    {\normalsize\bf \@author\par}
+  \else
+    {\normalsize\bf Anonymous authors\par}
+    \vskip 0.04in
+    {\small\it Paper under double-blind review\par}
+  \fi\fi
+  \vskip 0.22in
+  }
+}
+
+\renewenvironment{abstract}%
+{\vskip 0.05in%
+\centerline{\large\bf Abstract}%
+\vspace{0.4ex}%
+\begin{quote}\small}%
+{\par\end{quote}\vskip 1ex}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt plus 0.6pt minus 0.6pt}
