@@ -4,7 +4,7 @@ Official code, proofs, unit tests, and reproduction scripts for:
 
 > **Curvature-Weighted Gradient Diversity: Exact Lyapunov Characterization, the Step-Size Halving Confound, and SNR-Gated Adaptive Schedules**  
 > *Under double-blind review for Transactions on Machine Learning Research (TMLR)*
-
+ 
 ---
 
 ## Overview
