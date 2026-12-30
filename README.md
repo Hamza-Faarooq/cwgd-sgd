@@ -7,7 +7,7 @@
 ![Venue](https://img.shields.io/badge/TMLR-under%20review-8A2BE2)
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 ![Tests](https://img.shields.io/badge/unit%20tests-17-2EA44F)
-![License](https://img.shields.io/badge/license-MIT-blue)
+![License](https://img.shields.io/badge/license-MIT-blue) 
 
 [Overview](#-overview) •
 [Contributions](#-main-contributions) •
