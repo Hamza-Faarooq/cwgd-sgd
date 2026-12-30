@@ -11,7 +11,7 @@
 
 [Overview](#-overview) •
 [Contributions](#-main-contributions) •
-[Results](#-key-results) •
+[Results](#-key-results) • 
 [Quickstart](#-quickstart) •
 [Usage](#-minimal-usage) •
 [Structure](#-repository-structure) •
